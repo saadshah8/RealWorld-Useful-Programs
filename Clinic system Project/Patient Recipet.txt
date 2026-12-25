@@ -1,8 +1,8 @@
 
 	Id : 2
-	Name : muhammad hassaan
+	Name : sample patient
 	Age : 15
-	DOB : 13-07-03
+	DOB : 01-01-09
 	Gender : m
 	Appointment For : neuro Checkup
 	Appointment with : Dr.Uzaif
